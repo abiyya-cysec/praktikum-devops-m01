@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# sysreport.sh - Laporan kesehatan sistem ringkas untuk kebutuhan operasional
 set -euo pipefail
 readonly SCRIPT_NAME="$(basename "$0")"
 readonly VERSION="1.0.0"
