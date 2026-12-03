@@ -2,8 +2,7 @@
 # setup.sh - Otomasi penyiapan & verifikasi aplikasi (The First Way: Flow)
 set -euo pipefail
 APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-# shellcheck source=lib/common.sh
-# shellcheck source=lib/common.sh
+# shellcheck disable=SC1091
 source "$APP_DIR/lib/common.sh"
 VENV_DIR="$APP_DIR/.venv"
 PORT="${PORT:-5000}"
