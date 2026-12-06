@@ -92,8 +92,6 @@ jobs:
         with:
           pattern: laporan-test-*
           path: laporan
-      - name: Debug isi laporan
-        run: find laporan -type f || echo "folder laporan tidak ada"
       - name: Tulis ringkasan pada halaman run
         env:
           HASIL_TEST: ${{ needs.lint-test.result }}
@@ -109,7 +107,7 @@ jobs:
             echo "| lint-test | $HASIL_TEST |"
             echo "| image | $HASIL_IMAGE |"
             echo ""
-            python3 - laporan
+            python3 ringkasan.py laporan
           } >> "$GITHUB_STEP_SUMMARY"
 
   promote-staging:
